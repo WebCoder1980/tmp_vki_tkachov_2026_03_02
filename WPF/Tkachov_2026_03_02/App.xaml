@@ -1,0 +1,9 @@
+﻿<Application x:Class="Tkachov_2026_03_02.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:Tkachov_2026_03_02"
+             StartupUri="AuthWindow.xaml">
+    <Application.Resources>
+
+    </Application.Resources>
+</Application>
